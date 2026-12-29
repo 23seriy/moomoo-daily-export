@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.sergei.moomoo-daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/Users/macbook/moomoo_daily.py</string>
+  </array>
+  <!-- Check every hour; the script's once-a-day guard makes it export
+       only on the first successful run of the day. -->
+  <key>StartInterval</key>
+  <integer>3600</integer>
+  <key>StandardOutPath</key><string>/tmp/moomoo_daily.out</string>
+  <key>StandardErrorPath</key><string>/tmp/moomoo_daily.err</string>
+</dict>
+</plist>
